@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2289 -->
+<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2310 -->
 <plugin version="1">
   <name> WeatherRouting </name>
-  <version> 1.15.45.9-beta+2289.b5b1c06 </version>
+  <version> 1.15.45.9-beta+2310.3967cfa </version>
   <release> 9 </release>
   <summary> Compute optimal routes based on weather and constraints. </summary>
 
@@ -19,6 +19,6 @@ on weather data, automatic boat polar computation.
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-darwin-wx32-universal-10-tarball/versions/1.15.45.9-beta+2289.b5b1c06/WeatherRouting-1.15.45.9-beta+2289.b5b1c06_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 7acc667ba658c4d9cb34234a5bbaaa5412d14e6852923b51d19a92d8932a8d23 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-darwin-wx32-universal-10-tarball/versions/1.15.45.9-beta+2310.3967cfa/WeatherRouting-1.15.45.9-beta+2310.3967cfa_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 22326563ea8fa8039dfc3554b95a3e607f1f5217b56de540f68de8bb70f248af </tarball-checksum>
 </plugin>
