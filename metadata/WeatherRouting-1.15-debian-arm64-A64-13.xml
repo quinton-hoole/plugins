@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> WeatherRouting </name>
-  <version> 1.15.45.9-beta+2273.07d804d </version>
+  <version> 1.15.45.9-beta+2281.22d44a7 </version>
   <release> 9 </release>
   <summary> Compute optimal routes based on weather and constraints. </summary>
 
@@ -19,6 +19,6 @@ on weather data, automatic boat polar computation.
   <target>debian-arm64</target>
   <target-version>13</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-debian-arm64-A64-13-tarball/versions/1.15.45.9-beta+2273.07d804d/WeatherRouting-1.15.45.9-beta+2273.07d804d_debian-arm64-13-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 787f4ef8c8aceeb2d1eb9fb1ea440ac41dff355a993746d5f69fa60ada1b182b </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-debian-arm64-A64-13-tarball/versions/1.15.45.9-beta+2281.22d44a7/WeatherRouting-1.15.45.9-beta+2281.22d44a7_debian-arm64-13-arm64.tar.gz </tarball-url>
+  <tarball-checksum> 83dca46a595d14bbac24cb3546376d75db8d5be112964656e62cf1060750a8fe </tarball-checksum>
 </plugin>
