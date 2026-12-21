@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2231 -->
+<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2242 -->
 <plugin version="1">
   <name> WeatherRouting </name>
-  <version> 1.15.45.9-beta+2231.5f4586b </version>
+  <version> 1.15.45.9-beta+2242.274911c </version>
   <release> 9 </release>
   <summary> Compute optimal routes based on weather and constraints. </summary>
 
@@ -19,6 +19,6 @@ on weather data, automatic boat polar computation.
   <target>flatpak-aarch64</target>
   <target-version>24.08</target-version>
   <target-arch>aarch64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-flatpak-aarch64-A64-24.08-tarball/versions/1.15.45.9-beta+2231.5f4586b/WeatherRouting-1.15.45.9-beta+2231.5f4586b_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> 09fd9aabed5ecaa54ccdb6ee5b87ae8c7c9c53b5949df5404e4b8d3b45dfc314 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-flatpak-aarch64-A64-24.08-tarball/versions/1.15.45.9-beta+2242.274911c/WeatherRouting-1.15.45.9-beta+2242.274911c_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> 93398e80ce3246e3f8d3c3ee151517f4557945a8a04a7844ba32ffe573d1f32f </tarball-checksum>
 </plugin>
