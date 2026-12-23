@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2576 -->
+<!-- https://circleci.com/gh/quinton-hoole/weather_routing_pi/2594 -->
 <plugin version="1">
   <name> WeatherRouting </name>
-  <version> 1.15.45.9-beta+2576.6f23442 </version>
+  <version> 1.15.45.9-beta+2594.72bc0fa </version>
   <release> 9 </release>
   <summary> Compute optimal routes based on weather and constraints. </summary>
 
@@ -19,6 +19,6 @@ on weather data, automatic boat polar computation.
   <target>msvc-wx32</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-msvc-wx32-10-tarball/versions/1.15.45.9-beta+2576.6f23442/WeatherRouting-1.15.45.9-beta+2576.6f23442_msvc-wx32-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> 1ccc9109b9c63b9e1d6433b965517010086cbb559b1bac0aa194a5c35bf1334c </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/quinton/weather_routing_pi-alpha/raw/names/WeatherRouting-1.15-msvc-wx32-10-tarball/versions/1.15.45.9-beta+2594.72bc0fa/WeatherRouting-1.15.45.9-beta+2594.72bc0fa_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 5cb8fc182d3d00847209e9f8e0eebbe5bf87304aefc3cc15dffae2cb89c55567 </tarball-checksum>
 </plugin>
